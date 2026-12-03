@@ -1,0 +1,11 @@
+{
+    "manufacturer": "aimaker",
+    "type": "aimaker-es3c35p",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "aimaker-es3c35p",
+            "sdkconfig_append": []
+        }
+    ]
+}
